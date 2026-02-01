@@ -1,0 +1,114 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+}
+.hero {
+    background: #ffb347;
+    color: #fff;
+    padding: 40px 0 20px 0;
+    text-align: center;
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+.card {
+    background: #fffbe7;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    padding: 18px;
+    width: 260px;
+    text-align: center;
+}
+.card-badge {
+    background: #ffb347;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+.price {
+    color: #e67e22;
+    font-weight: bold;
+}
+.rating {
+    margin: 8px 0;
+    color: #f39c12;
+}
+.section {
+    margin-top: 40px;
+}
+.stats {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    margin: 16px 0;
+}
+.stat-item {
+    background: #fffbe7;
+    border-radius: 8px;
+    padding: 16px 24px;
+    text-align: center;
+}
+.stat-number {
+    font-size: 2em;
+    font-weight: bold;
+    color: #ffb347;
+}
+.stat-label {
+    font-size: 1em;
+    color: #555;
+}
+.testimonials {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.testimonial-card {
+    background: #f7f7f7;
+    border-radius: 8px;
+    padding: 18px;
+    width: 300px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+.testimonial-author {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffb347;
+}
+.btn {
+    display: inline-block;
+    background: #ffb347;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+.btn:hover {
+    background: #e67e22;
+}
+footer {
+    margin-top: 40px;
+    text-align: center;
+    color: #888;
+    font-size: 0.95em;
+}
